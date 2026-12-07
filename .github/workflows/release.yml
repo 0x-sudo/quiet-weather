@@ -1,4 +1,4 @@
-name: Draft APK release
+name: Publish APK release
 
 on:
   push:
@@ -64,8 +64,11 @@ jobs:
           cp app/build/outputs/apk/release/app-release.apk quiet-weather.apk
           "$ANDROID_HOME/build-tools/37.0.0/apksigner" verify quiet-weather.apk
 
-      - name: Create draft release
+      - name: Publish release
         env:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ inputs.tag || github.ref_name }}
-        run: gh release create "$TAG" quiet-weather.apk --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes --draft
+        run: |
+          gh release create "$TAG" quiet-weather.apk --repo "$GITHUB_REPOSITORY" --verify-tag \
+            --title "Quiet Weather ${TAG#v}" --generate-notes \
+            --notes 'Download **quiet-weather.apk** under Assets to install Quiet Weather.'
