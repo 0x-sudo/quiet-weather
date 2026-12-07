@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="home_today">Today</string>
+    <string name="home_map">Map</string>
+    <string name="home_places">Places</string>
+    <string name="home_settings">Settings</string>
+    <string name="home_rain_from">Rain %1$s</string>
+    <string name="home_snow_from">Snow %1$s</string>
+    <string name="home_map_choose_place">Choose a place to see its weather map.</string>
+    <string name="home_page">Place %1$d of %2$d</string>
+    <string name="home_use_location">Use current location</string>
+    <string name="home_search_city">Search city</string>
+    <string name="home_locating">Finding your location</string>
+    <string name="home_location_error">Can\'t find your location</string>
+    <string name="home_location_hint">Check that location is on, or search for a city.</string>
+    <string name="home_refresh_error">Couldn\'t refresh</string>
+    <string name="home_refresh">Refresh weather</string>
+    <string name="home_refreshing">Refreshing weather</string>
+    <string name="home_loading">Loading weather</string>
+    <string name="home_retry">Retry</string>
+    <string name="home_hourly">Hourly forecast</string>
+    <string name="home_daily">Daily forecast</string>
+    <string name="home_feels_like">Feels like %1$s</string>
+    <string name="home_high_low">H %1$s · L %2$s</string>
+    <string name="home_high_low_spoken">High %1$s. Low %2$s.</string>
+    <plurals name="home_active_alerts">
+        <item quantity="one">%1$d active alert</item>
+        <item quantity="other">%1$d active alerts</item>
+    </plurals>
+    <string name="home_close_day">Close day forecast</string>
+    <string name="home_hourly_unavailable">No hourly forecast</string>
+    <string name="home_unavailable">Unavailable</string>
+    <string name="home_missing_temperature">—</string>
+    <string name="home_day_feels_like">Feels like</string>
+    <string name="home_day_range">%1$s to %2$s</string>
+    <string name="home_temperature_high_low">%1$s / %2$s</string>
+    <string name="home_temperature_actual">Actual</string>
+    <string name="home_precipitation">Precipitation</string>
+    <string name="home_precip_chance">%1$s chance</string>
+    <string name="home_wind">Wind</string>
+    <string name="home_uv">UV index</string>
+    <string name="home_sunrise">Sunrise</string>
+    <string name="home_sunset">Sunset</string>
+    <string name="home_forecast_old">Forecast %1$d h old</string>
+    <string name="home_offline_old">Offline · %1$d h old</string>
+</resources>

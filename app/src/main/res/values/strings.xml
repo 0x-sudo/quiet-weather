@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Quiet Weather</string>
+    <string name="attribution_open_meteo">Open-Meteo · CC BY 4.0</string>
+    <string name="widget_now_label">Now</string>
+    <string name="widget_clock_label">Clock and weather</string>
+    <string name="widget_hourly_label">Hourly</string>
+    <string name="widget_air_label">Air quality</string>
+</resources>

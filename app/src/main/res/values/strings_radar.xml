@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="radar_title">Radar</string>
+    <string name="radar_open">Open radar</string>
+    <string name="radar_back">Back</string>
+    <string name="radar_play">Play radar</string>
+    <string name="radar_pause">Pause radar</string>
+    <string name="radar_light">Light</string>
+    <string name="radar_heavy">Heavy</string>
+    <string name="radar_intensity">Precipitation intensity</string>
+    <string name="radar_light_snow">Light snow</string>
+    <string name="radar_heavy_snow">Heavy snow</string>
+    <string name="radar_snow_intensity">Snow intensity</string>
+    <string name="radar_map">Map for %1$s</string>
+    <string name="radar_zoom_in">Zoom in</string>
+    <string name="radar_zoom_out">Zoom out</string>
+    <string name="radar_recenter">Center on place</string>
+    <string name="radar_unavailable">Radar unavailable</string>
+    <string name="radar_retry">Retry</string>
+    <string name="radar_attribution" translatable="false">© OpenStreetMap</string>
+    <string name="radar_attribution_with_radar" translatable="false">© OpenStreetMap · RainViewer</string>
+    <string name="radar_map_credits">Map credits</string>
+    <string name="radar_credit_openfreemap" translatable="false">OpenFreeMap</string>
+    <string name="radar_credit_openfreemap_detail">Vector map tiles</string>
+    <string name="radar_credit_openmaptiles" translatable="false">© OpenMapTiles</string>
+    <string name="radar_credit_openmaptiles_detail">Vector tile schema</string>
+    <string name="radar_credit_osm">OpenStreetMap contributors</string>
+    <string name="radar_credit_osm_detail">Map data · Open Database License (ODbL)</string>
+    <string name="radar_credit_rainviewer" translatable="false">RainViewer</string>
+    <string name="radar_credit_maplibre" translatable="false">MapLibre</string>
+    <string name="radar_credit_maplibre_detail">Map rendering</string>
+    <string name="map_title">Map</string>
+    <string name="map_layers">Layers</string>
+    <string name="map_layer_radar_detail">RainViewer · past 2 hours</string>
+    <string name="map_layer_rain">Rain forecast</string>
+    <string name="map_layer_rain_detail">GeoMet · hourly precipitation</string>
+    <string name="map_hourly_precip">Previous hour</string>
+    <string name="map_precip_trace">Trace</string>
+    <string name="map_layer_satellite">Satellite</string>
+    <string name="map_layer_satellite_detail">VIIRS · daily true color</string>
+    <string name="map_layer_ir">Infrared clouds</string>
+    <string name="map_layer_ir_detail">GOES-East · cloud tops over the Americas and Atlantic</string>
+    <string name="map_ir_region">Move to the Americas or Atlantic for GOES-East imagery</string>
+    <string name="map_layer_wind">Wind</string>
+    <string name="map_layer_wind_detail">ECMWF · wind at 10 m across the map</string>
+    <string name="map_play_particles">Animate wind</string>
+    <string name="map_stop_particles">Stop wind animation</string>
+    <string name="map_observed">Observed</string>
+    <string name="map_forecast">Forecast</string>
+    <string name="map_frame_age">Radar · %1$s</string>
+    <string name="map_no_coverage">No radar coverage</string>
+    <string name="map_layer_unavailable">Can\'t load layer</string>
+    <string name="map_overlays">Overlays</string>
+    <string name="map_warnings">Warnings</string>
+    <string name="map_warning_list">Warning list</string>
+    <string name="map_no_warnings">No active warnings from the available feeds for this area.</string>
+    <string name="map_warnings_unavailable">Can’t load warnings for this area.</string>
+    <string name="map_warning_no_boundary">No boundary supplied</string>
+    <string name="map_warning_extreme">Extreme</string>
+    <string name="map_warning_severe">Severe</string>
+    <string name="map_warning_moderate">Moderate</string>
+    <string name="map_warning_minor">Minor</string>
+    <string name="map_warning_issued">Issued · %1$s</string>
+    <string name="map_warning_expires">Expires · %1$s</string>
+    <string name="map_warning_source">Source · %1$s</string>
+    <string name="map_places_list">Places list</string>
+    <string name="map_places">Saved places</string>
+    <string name="map_no_places">No saved places yet. Tap a point on the map to save it.</string>
+    <string name="map_pin_value">%1$s · %2$s</string>
+    <string name="map_day_night">Day and night</string>
+    <string name="map_golden_window">Golden hour %1$s–%2$s</string>
+    <string name="map_sunset_at">Sunset %1$s</string>
+    <string name="map_sunset_bearing">%1$d° %2$s</string>
+    <string name="map_sunset_label">Sunset bearing</string>
+    <string name="map_no_sunset_short">None today</string>
+    <string name="map_no_sunset">No sunset at this latitude today</string>
+    <string name="map_point_at_center">Forecast at map center</string>
+    <string name="map_point_unavailable">No point forecast for this time.</string>
+    <string name="map_rain_chance">Rain chance</string>
+    <string name="map_wind_bearing">Wind · %1$s</string>
+    <string name="map_save_place">Save</string>
+    <string name="map_saved_place">Place saved</string>
+    <string name="map_open_forecast">Open forecast</string>
+    <string name="map_drier">Drier nearby</string>
+    <string name="map_sunnier">More sun</string>
+    <string name="map_finder_window">Next 6 hours · %1$s–%2$s</string>
+    <string name="map_compare_unavailable">Can’t compare forecasts right now.</string>
+    <string name="map_no_difference">No clear difference</string>
+    <string name="map_finder_rain">%1$d points lower peak rain chance</string>
+    <string name="map_finder_sun">%1$s more sunshine</string>
+    <string name="map_finder_reason">%1$s away · %2$s</string>
+    <string name="map_dash" translatable="false">—</string>
+    <string name="map_credit_eccc">Environment and Climate Change Canada</string>
+    <string name="map_credit_nasa" translatable="false">NASA GIBS</string>
+    <string name="map_credit_nws">US National Weather Service</string>
+    <string name="map_credit_meteoalarm" translatable="false">MeteoAlarm</string>
+    <string name="map_credit_openmeteo" translatable="false">Open-Meteo</string>
+    <string name="map_credit_openmeteo_detail">Point and wind forecasts · CC BY 4.0</string>
+    <string name="map_wind_arrow">Maximum arrow length</string>
+    <string name="map_ir_warmer">Warmer</string>
+    <string name="map_ir_colder">Colder</string>
+    <string name="map_point_reading">%1$s: %2$s</string>
+    <string name="map_credit_ecmwf">ECMWF</string>
+</resources>

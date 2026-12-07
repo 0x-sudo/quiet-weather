@@ -1,0 +1,7 @@
+Solar Icons by 480 Design, CC BY 4.0
+https://www.figma.com/community/file/1166831539721848736
+https://creativecommons.org/licenses/by/4.0/
+
+Bold Duotone icons obtained via Iconify: https://icon-sets.iconify.design/solar/
+Converted to Android VectorDrawables for Quiet Weather. Weather icons were
+split into separately tinted layers, and some were combined or repositioned.

@@ -1,0 +1,23 @@
+Quiet Weather uses these data sources and open-source components:
+
+• Open-Meteo weather data — Creative Commons Attribution 4.0 International.
+  https://open-meteo.com/en/terms
+• RainViewer radar data — https://www.rainviewer.com/
+• OpenStreetMap contributors — Open Database License (ODbL).
+  https://www.openstreetmap.org/copyright
+• OpenFreeMap basemap — https://openfreemap.org/
+  Vector tile schema by OpenMapTiles — https://openmaptiles.org/
+• ECCC GeoMet precipitation forecasts — https://eccc-msc.github.io/open-data/
+• NASA GIBS satellite imagery — https://www.earthdata.nasa.gov/data/tools/gibs
+• Weather alerts — US National Weather Service and MeteoAlarm.
+• MapLibre Native — BSD 2-Clause. See MapLibre-Native-BSD-2-Clause.txt.
+• MapLibre Compose — BSD 3-Clause. See MapLibre-Compose-BSD-3-Clause.txt.
+• Google Sans Flex by the Google Sans Flex Authors — SIL Open Font License 1.1.
+  Bundled as a subset of the original variable font. See OFL-1.1.txt.
+• Solar Icons by 480 Design — Creative Commons Attribution 4.0 International.
+  See Solar-Icons-CC-BY-4.0.txt.
+• AndroidX libraries (including Compose, Material 3, Glance, WorkManager,
+  Activity, Core, Lifecycle and ProfileInstaller) — The Android Open Source
+  Project, Apache License 2.0. See Apache-2.0.txt.
+• Kotlin standard library and kotlinx.coroutines — JetBrains and contributors,
+  Apache License 2.0. See Apache-2.0.txt.

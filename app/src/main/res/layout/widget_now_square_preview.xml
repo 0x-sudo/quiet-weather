@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/widget_round"
+    android:gravity="center"
+    android:orientation="vertical">
+    <FrameLayout android:layout_width="30dp" android:layout_height="30dp"
+        android:background="@drawable/widget_metric_badge" android:backgroundTint="#D8D8DE">
+        <include layout="@layout/widget_sample_condition" android:layout_width="22dp"
+            android:layout_height="22dp" android:layout_gravity="center" />
+    </FrameLayout>
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:layout_marginTop="4dp" android:includeFontPadding="false"
+        android:text="@string/widget_sample_temp" android:textColor="#222226"
+        android:textSize="39sp" android:textStyle="bold" />
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:includeFontPadding="false" android:text="@string/widget_sample_conditions"
+        android:textColor="#48484E" android:textSize="11sp" />
+</LinearLayout>

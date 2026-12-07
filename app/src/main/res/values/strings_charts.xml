@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="chart_now">Now</string>
+    <string name="chart_today">Today</string>
+    <string name="chart_unavailable">Not available</string>
+    <string name="chart_missing_value">—</string>
+    <string name="chart_hour_description">%1$s. %2$s. %3$s.</string>
+    <string name="chart_hour_chance">" %1$s chance of precipitation."</string>
+    <string name="chart_day_description">%1$s. %2$s. Low %3$s. High %4$s.</string>
+    <string name="chart_day_current">" Current temperature %1$s."</string>
+    <string name="chart_temperature">Temp</string>
+    <string name="chart_feels_like">Feels like</string>
+    <string name="chart_precipitation">Precipitation</string>
+    <string name="chart_detail_description">Temperature from %1$s to %2$s. Feels like %3$s to %4$s. Hourly precipitation up to %5$s.</string>
+    <string name="chart_detail_now">" Current hour: %1$s."</string>
+    <string name="chart_nowcast_step">Through %1$s: %2$s.</string>
+</resources>
