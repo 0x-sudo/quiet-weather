@@ -4,6 +4,12 @@ on:
   push:
     tags:
       - 'v*'
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Existing release tag
+        required: true
+        type: string
 
 permissions:
   contents: write
@@ -15,12 +21,18 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+          ref: ${{ inputs.tag && format('refs/tags/{0}', inputs.tag) || github.ref }}
 
       - uses: actions/setup-java@d1374f8ac74474200d16ef8ecee22c7ae7a51880 # v6.3.0
         with:
           distribution: temurin
           java-version: '25'
-          check-latest: true
+          cache: gradle
+
+      - name: Set up Android SDK
+        uses: android-actions/setup-android@be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd # v4.0.4
+        with:
+          packages: 'platforms;android-37.2 build-tools;37.0.0'
 
       - name: Build and verify signed APK
         shell: bash
@@ -34,7 +46,6 @@ jobs:
           : "${ANDROID_KEYSTORE_PASSWORD:?Set the ANDROID_KEYSTORE_PASSWORD secret}"
           : "${ANDROID_KEY_ALIAS:?Set the ANDROID_KEY_ALIAS secret}"
           : "${ANDROID_KEY_PASSWORD:?Set the ANDROID_KEY_PASSWORD secret}"
-          sdkmanager 'platforms;android-37.2' 'build-tools;37.0.0'
           umask 077
           export ANDROID_KEYSTORE_PATH="$RUNNER_TEMP/quiet-weather.keystore"
           trap 'rm -f "$ANDROID_KEYSTORE_PATH"' EXIT
@@ -47,5 +58,5 @@ jobs:
       - name: Create draft release
         env:
           GH_TOKEN: ${{ github.token }}
-          TAG: ${{ github.ref_name }}
+          TAG: ${{ inputs.tag || github.ref_name }}
         run: gh release create "$TAG" quiet-weather.apk --repo "$GITHUB_REPOSITORY" --verify-tag --generate-notes --draft
