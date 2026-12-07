@@ -18,6 +18,14 @@ jobs:
   release:
     runs-on: ubuntu-24.04
     steps:
+      - name: Check release tag
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          TAG: ${{ inputs.tag }}
+        shell: bash
+        run: |
+          [[ "$TAG" == v* ]] && git check-ref-format "refs/tags/$TAG"
+
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
@@ -28,6 +36,7 @@ jobs:
           distribution: temurin
           java-version: '25'
           cache: gradle
+          cache-path: ~/.gradle/caches/modules-2
 
       - name: Set up Android SDK
         uses: android-actions/setup-android@be39fa834029ff78f1a44aa3bb0819b8fc2bd8fd # v4.0.4
