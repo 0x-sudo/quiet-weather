@@ -30,14 +30,23 @@ android {
         ignoreAssetsPatterns += "maplibre_logo.xml"
     }
 
+    val releaseKeystore = providers.environmentVariable("ANDROID_KEYSTORE_PATH")
+    val distributionSigning = releaseKeystore.orNull?.let { path ->
+        signingConfigs.create("distribution") {
+            storeFile = file(path)
+            storePassword = providers.environmentVariable("ANDROID_KEYSTORE_PASSWORD").get()
+            keyAlias = providers.environmentVariable("ANDROID_KEY_ALIAS").get()
+            keyPassword = providers.environmentVariable("ANDROID_KEY_PASSWORD").get()
+        }
+    }
+
     buildTypes {
         release {
             isMinifyEnabled = true
             isShrinkResources = true
             vcsInfo.include = false
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
-            // Local testing only. Replace with a real key before distribution.
-            signingConfig = signingConfigs.getByName("debug")
+            signingConfig = distributionSigning ?: signingConfigs.getByName("debug")
         }
     }
 

@@ -42,8 +42,21 @@ Then run:
 
 The APK is in `app/build/outputs/apk/release/`.
 
-Note: release builds use the debug key.
-Use your own key before you share the app.
+Local builds use the debug key unless you set a release key.
+
+## GitHub releases
+
+Add these repository secrets for your Android release key:
+
+- `ANDROID_KEYSTORE_BASE64`: the keystore file encoded as Base64
+- `ANDROID_KEYSTORE_PASSWORD`: the keystore password
+- `ANDROID_KEY_ALIAS`: the key alias
+- `ANDROID_KEY_PASSWORD`: the key password
+
+Keep a backup of your release key. Use the same key for updates.
+Bump the app version in `app/build.gradle.kts` for each new release.
+Push a tag such as `v0.1.0` to build `quiet-weather.apk` and attach it to a draft release.
+Review the draft before publishing.
 
 ## Data and credits
 
